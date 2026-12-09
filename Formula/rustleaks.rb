@@ -6,25 +6,25 @@ class Rustleaks < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/joshgarnett/rustleaks/releases/download/v0.3.1/rustleaks-0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "86059ed13241a4d270e2d5bf9b362024938a0db1a11e5070aef432542811ce1a"
+      url "https://github.com/joshgarnett/rustleaks/releases/download/v0.4.0/rustleaks-0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "041c0ff132579d43ddd315376b8f15f7241333decc498301c7d496def66d60ca"
     end
 
     on_intel do
-      url "https://github.com/joshgarnett/rustleaks/releases/download/v0.3.1/rustleaks-0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "e2381db54f13263fe9505f694d94d7a52d5289a0db596961d0a9ef91b03bdc26"
+      url "https://github.com/joshgarnett/rustleaks/releases/download/v0.4.0/rustleaks-0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "16dfc60a20346c3c58b9612938137f81e654effae58c71ce5e32fb43a4f91769"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/joshgarnett/rustleaks/releases/download/v0.3.1/rustleaks-0.3.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2f6f14eed2c9bc6a435a8138ce5075c418c7b0b7ad2e88ed184227f8f7877c2f"
+      url "https://github.com/joshgarnett/rustleaks/releases/download/v0.4.0/rustleaks-0.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6ccf1aaeacc4f13e5b58ef4536fe29556bf3881c512a442fa18456b34213d4db"
     end
 
     on_intel do
-      url "https://github.com/joshgarnett/rustleaks/releases/download/v0.3.1/rustleaks-0.3.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f6542fe4182cd58dc67dbdf28b4c47c925af1fa8c4af3ed749bb5945badc1f07"
+      url "https://github.com/joshgarnett/rustleaks/releases/download/v0.4.0/rustleaks-0.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "447199bbe97ac169af040744cd8dd2722c21f4e4c62c4859f226d39fd5054f36"
     end
   end
 
